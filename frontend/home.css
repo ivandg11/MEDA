@@ -1,0 +1,638 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+.meda-root {
+  --navy-900: #0b2540;
+  --navy-700: #143a5c;
+  --navy-600: #1c4a70;
+  --paper: #f6f7f6;
+  --teal: #17957d;
+  --teal-dark: #0f6e5c;
+  --gold: #e3a82b;
+  --ink: #10171c;
+  --ink-soft: #4b565e;
+  --white-70: rgba(255, 255, 255, 0.72);
+  --white-50: rgba(255, 255, 255, 0.5);
+  font-family: 'IBM Plex Sans', sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+}
+.meda-root * {
+  box-sizing: border-box;
+}
+.meda-display {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.meda-mono {
+  font-family: 'IBM Plex Mono', monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Nav */
+.meda-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px clamp(20px, 5vw, 64px);
+  background: #fff;
+  border-bottom: 1px solid #e7e9e6;
+  box-shadow: 0 8px 24px rgba(11, 37, 64, 0.06);
+}
+.meda-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.meda-logo-img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+.meda-logo-mark {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: #fff;
+}
+.meda-logo-sub {
+  font-size: 11px;
+  color: var(--teal);
+  font-family: 'IBM Plex Mono', monospace;
+  letter-spacing: 0.06em;
+}
+.meda-nav-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 3vw, 32px);
+}
+.meda-nav-links a {
+  color: var(--navy-900);
+  text-decoration: none;
+  font-size: 14px;
+}
+.meda-nav-links a:hover {
+  color: #e3a82b;
+}
+.meda-btn-nav {
+  background: var(--teal);
+  color: #fff;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* Hero */
+.meda-hero {
+  background: var(--navy-900);
+  padding: clamp(48px, 8vw, 96px) clamp(20px, 5vw, 64px) 0;
+  position: relative;
+  overflow: hidden;
+}
+.meda-hero-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+.meda-eyebrow {
+  color: var(--gold);
+  font-size: 12px;
+  font-family: 'IBM Plex Mono', monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.meda-h1 {
+  color: #fff;
+  font-size: clamp(32px, 5.2vw, 52px);
+  line-height: 1.12;
+  margin: 0 0 20px;
+}
+.meda-sub {
+  color: var(--white-70);
+  font-size: clamp(15px, 1.8vw, 18px);
+  max-width: 540px;
+  margin: 0 auto 36px;
+}
+.meda-cta-row {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 56px;
+}
+.meda-btn-primary {
+  background: var(--teal);
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.meda-btn-primary:hover {
+  background: var(--teal-dark);
+}
+.meda-btn-outline {
+  background: transparent;
+  color: #fff;
+  border: 1px solid var(--white-50);
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+}
+.meda-btn-outline:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.meda-ekg-hero {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Background / quote */
+.meda-quote-section {
+  padding: clamp(56px, 8vw, 96px) clamp(20px, 5vw, 64px);
+  text-align: center;
+}
+.meda-quote {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 600;
+  font-size: clamp(22px, 3.4vw, 34px);
+  max-width: 680px;
+  margin: 0 auto;
+  color: var(--navy-900);
+}
+.meda-quote-mark {
+  color: var(--teal);
+}
+
+/* Programas */
+.meda-programs,
+.meda-packages {
+  padding: clamp(56px, 8vw, 96px) clamp(20px, 5vw, 64px);
+}
+.meda-programs {
+  background: var(--paper);
+}
+.meda-packages {
+  background: #0b2540;
+}
+.meda-section-head {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 44px;
+}
+.meda-section-head p {
+  color: var(--navy-900);
+  font-size: clamp(15px, 1.6vw, 17px);
+  margin: 14px auto 0;
+}
+.meda-program-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.meda-program-card,
+.meda-package-card,
+.meda-includes-card {
+  border: 1px solid #e4e6e3;
+  border-radius: 8px;
+  background: #fff;
+}
+.meda-program-card {
+  padding: 26px 24px;
+  overflow: hidden;
+}
+.meda-program-topline {
+  width: 42px;
+  height: 3px;
+  background: var(--teal);
+  border-radius: 2px;
+  margin-bottom: 22px;
+}
+.meda-program-card:nth-child(2) .meda-program-topline {
+  background: var(--gold);
+}
+.meda-program-card:nth-child(3) .meda-program-topline {
+  background: #c1352b;
+}
+.meda-program-card h3,
+.meda-package-card h3,
+.meda-includes-card h3 {
+  color: var(--navy-900);
+  font-size: 22px;
+  margin: 0 0 10px;
+}
+.meda-program-card p {
+  color: var(--ink-soft);
+  margin: 0 0 18px;
+}
+.meda-program-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.meda-program-card li {
+  color: var(--ink);
+  font-size: 14px;
+  padding: 10px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+.meda-certificate-note {
+  max-width: 1120px;
+  margin: 20px auto 0;
+  padding: 16px 18px;
+  border-left: 3px solid var(--gold);
+  background: #fbf9f5;
+  color: var(--navy-900);
+  font-weight: 500;
+}
+
+/* Paquetes */
+.meda-package-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.meda-package-group-head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #dde2df;
+}
+.meda-package-group-head span {
+  color: var(--gold);
+  font-size: 11px;
+}
+.meda-package-group-head h3 {
+  color: #fff;
+  font-size: clamp(22px, 3vw, 30px);
+  margin: 0;
+}
+.meda-plan-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.meda-plan-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 520px;
+  padding: 26px 24px;
+  border: 1px solid #dfe4e1;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 16px 40px rgba(11, 37, 64, 0.06);
+}
+.meda-plan-card.featured {
+  background: linear-gradient(180deg, var(--navy-700), var(--navy-900));
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+.meda-plan-badge {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #d9edf0;
+  font-size: 10px;
+}
+.meda-plan-heading h4 {
+  margin: 0 0 10px;
+  color: var(--navy-900);
+  font-size: 27px;
+}
+.meda-plan-card.featured .meda-plan-heading h4 {
+  color: #fff;
+}
+.meda-plan-heading p {
+  min-height: 48px;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 15px;
+  font-weight: 600;
+}
+.meda-plan-card.featured .meda-plan-heading p {
+  color: var(--white-70);
+}
+.meda-plan-price {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 28px 0 22px;
+}
+.meda-plan-price span {
+  align-self: flex-start;
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+.meda-plan-price strong {
+  color: var(--navy-900);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(44px, 5vw, 58px);
+  line-height: 0.95;
+}
+.meda-plan-price small {
+  color: var(--ink-soft);
+  font-size: 12px;
+}
+.meda-plan-card.featured .meda-plan-price span,
+.meda-plan-card.featured .meda-plan-price small {
+  color: var(--white-70);
+}
+.meda-plan-card.featured .meda-plan-price strong {
+  color: #fff;
+}
+.meda-plan-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  width: 100%;
+  border-radius: 999px;
+  background: var(--navy-900);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+.meda-plan-button.primary {
+  background: var(--teal);
+}
+.meda-plan-button:hover {
+  background: var(--teal-dark);
+}
+.meda-plan-periods {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.meda-plan-periods div {
+  padding: 12px;
+  border-radius: 8px;
+  background: #f6f7f6;
+}
+.meda-plan-card.featured .meda-plan-periods div {
+  background: rgba(255, 255, 255, 0.09);
+}
+.meda-plan-periods span,
+.meda-plan-periods strong {
+  display: block;
+}
+.meda-plan-periods span {
+  color: var(--ink-soft);
+  font-size: 11px;
+}
+.meda-plan-periods strong {
+  color: var(--navy-900);
+  font-size: 14px;
+}
+.meda-plan-card.featured .meda-plan-periods span {
+  color: var(--white-70);
+}
+.meda-plan-card.featured .meda-plan-periods strong {
+  color: #fff;
+}
+.meda-plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.meda-plan-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 0;
+  color: var(--ink);
+  font-size: 14px;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+.meda-plan-card.featured .meda-plan-features li {
+  color: #fff;
+  border-top-color: rgba(255, 255, 255, 0.12);
+}
+.meda-plan-features svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--teal);
+}
+.meda-plan-card.featured .meda-plan-features svg {
+  color: var(--gold);
+}
+.meda-payment-note {
+  max-width: 1120px;
+  margin: 22px auto 0;
+  padding: 18px 20px;
+  border-left: 3px solid var(--gold);
+  border-radius: 0 8px 8px 0;
+  background: #fff;
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+.meda-payment-note strong {
+  color: var(--navy-900);
+}
+
+/* Resultados */
+.meda-results {
+  background: #fff;
+  padding: clamp(56px, 8vw, 96px) clamp(20px, 5vw, 64px);
+}
+.meda-results-head {
+  text-align: center;
+  margin-bottom: 48px;
+}
+.meda-results-eyebrow {
+  font-size: 12px;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+.meda-results-title {
+  font-size: clamp(24px, 3vw, 32px);
+  color: var(--navy-900);
+}
+.meda-results-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 4vw, 48px);
+  max-width: 900px;
+  margin: 0 auto;
+}
+@media (max-width: 700px) {
+  .meda-results-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 980px) {
+  .meda-program-grid,
+  .meda-plan-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 640px) {
+  .meda-nav {
+    align-items: flex-start;
+    gap: 16px;
+    flex-direction: column;
+    color: #1c4a70;
+  }
+  .meda-nav-links {
+    width: 100%;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .meda-plan-card {
+    min-height: auto;
+  }
+
+  .meda-package-group-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+.meda-result-card {
+  border-radius: 8px;
+  padding: 28px 24px;
+  border: 1px solid #e4e6e3;
+}
+.meda-result-card.before {
+  background: #fbf9f5;
+}
+.meda-result-card.after {
+  background: #f0faf7;
+  border-color: #cfe9e1;
+}
+.meda-result-label {
+  font-size: 12px;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+.before .meda-result-label {
+  color: var(--gold);
+}
+.after .meda-result-label {
+  color: var(--teal);
+}
+.meda-ekg-small {
+  width: 100%;
+  height: 44px;
+  display: block;
+  margin-bottom: 18px;
+}
+.meda-result-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 15px;
+  color: var(--ink);
+}
+.meda-result-list li {
+  padding: 8px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+.meda-result-list li:first-child {
+  border-top: none;
+}
+
+/* Cita final */
+.meda-final {
+  background: var(--navy-900);
+  padding: clamp(56px, 9vw, 110px) clamp(20px, 5vw, 64px);
+  text-align: center;
+}
+.meda-final-line {
+  width: 40px;
+  height: 3px;
+  background: var(--gold);
+  margin: 0 auto 24px;
+  border-radius: 2px;
+}
+.meda-final h2 {
+  color: #fff;
+  font-size: clamp(24px, 3.6vw, 36px);
+  margin: 0 0 8px;
+}
+.meda-final p {
+  color: var(--white-70);
+  font-size: clamp(15px, 1.8vw, 18px);
+  margin: 0 0 32px;
+}
+
+/* Footer */
+.meda-footer {
+  background: var(--navy-900);
+  padding: 28px clamp(20px, 5vw, 64px) 0;
+}
+.meda-flag-stripe {
+  height: 4px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    #10171c 0%,
+    #10171c 33%,
+    #c1352b 33%,
+    #c1352b 66%,
+    var(--gold) 66%,
+    var(--gold) 100%
+  );
+  opacity: 0.85;
+}
+.meda-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 24px 0 28px;
+}
+.meda-footer-contact {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--white-70);
+  font-size: 14px;
+}
+.meda-footer-copy {
+  color: var(--white-50);
+  font-size: 13px;
+}
