@@ -46,7 +46,7 @@ body,
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 16px clamp(20px, 5vw, 64px);
+  padding: 8px clamp(20px, 5vw, 64px);
   background: #fff;
   border-bottom: 1px solid #e7e9e6;
   box-shadow: 0 8px 24px rgba(11, 37, 64, 0.06);
@@ -57,9 +57,11 @@ body,
   gap: 10px;
 }
 .meda-logo-img {
-  height: 40px;
-  width: auto;
+  width: clamp(150px, 14vw, 190px);
+  height: 68px;
   display: block;
+  object-fit: cover;
+  object-position: center;
 }
 .meda-logo-mark {
   font-family: 'Space Grotesk', sans-serif;
@@ -514,6 +516,10 @@ body,
     gap: 16px;
     flex-direction: column;
     color: #1c4a70;
+  }
+  .meda-logo-img {
+    width: 150px;
+    height: 58px;
   }
   .meda-nav-links {
     width: 100%;
